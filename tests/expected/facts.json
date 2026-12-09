@@ -304,10 +304,6 @@
  "K10": {
   "results": [
    [
-    "Bagel",
-    "/breads/bagel/"
-   ],
-   [
     "Black bread",
     "/breads/black-bread/"
    ],
@@ -329,7 +325,7 @@
    ]
   ],
   "status": 200,
-  "visible": "The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “bread” Bread Bagel Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\""
+  "visible": "The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Search results You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\""
  },
  "K11": {
   "/search/": {

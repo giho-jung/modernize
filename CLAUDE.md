@@ -16,12 +16,13 @@
 | 하는 일 | 명령 |
 |---|---|
 | 앱 Python (원본 — 고치지 않는다) | `.\.venv\Scripts\python.exe` |
-| 앱 Python (올린 판) | `.\.venv312\Scripts\python.exe` (올리기를 시작하면 이 줄이 기준이다) |
-| 서버 | `.\.venv\Scripts\python.exe manage.py runserver 8040` → http://127.0.0.1:8040/ |
-| 테스트 | `.\.venv\Scripts\python.exe manage.py test` |
-| Django 점검 | `.\.venv\Scripts\python.exe manage.py check` |
-| 빠진 마이그레이션 | `.\.venv\Scripts\python.exe manage.py makemigrations --check --dry-run` |
-| 설치된 판(pip 없는 venv) | `py -3.12 ..\setup\kituv.py pip list -p .venv` |
+| 앱 Python (올린 판 — 지금 기준) | `.\.venv312\Scripts\python.exe` (Wagtail 8.1 · Django 6 · Python 3.12) |
+| 서버 | `.\.venv312\Scripts\python.exe manage.py runserver 8040` → http://127.0.0.1:8040/ |
+| 테스트 | `.\.venv312\Scripts\python.exe manage.py test` |
+| Django 점검 | `.\.venv312\Scripts\python.exe manage.py check` |
+| 빠진 마이그레이션 | `.\.venv312\Scripts\python.exe manage.py makemigrations --check --dry-run` |
+| 설치된 판 | `.\.venv312\Scripts\python.exe -m pip show wagtail django` |
+| 원본 판 보기(pip 없는 venv) | `py -3.12 ..\setup\kituv.py pip list -p .venv` |
 
 - 키트 Python: `..\.tools\python\cpython-3.12.16-*\python.exe` (새 가상환경 `.venv312`를 만들 때)
 - DB는 `bakerydemodb`(SQLite). 테스트는 별도 테스트 DB를 쓴다. 실제 DB는 내가 말하기 전에 올리지 않는다

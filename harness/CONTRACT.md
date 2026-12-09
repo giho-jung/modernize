@@ -36,7 +36,7 @@
 | V3 | 기능 중심 테스트 | `<py> manage.py test` | 모두 통과, 실패 0 · 오류 0 · 건너뜀 0, **테스트 수가 기준점(고정 시점)보다 줄지 않았다** |
 | V4 | 앱이 켜진다 | `<py> manage.py check` | `System check identified no issues` |
 | V5 | 빠진 마이그레이션 없음 | `<py> manage.py makemigrations --check --dry-run` | `No changes detected` |
-| V6 | 테스트와 기대값이 기준점 그대로 | `git diff --stat <기준점 태그> -- tests/` | 출력 없음 (테스트를 처음 만든 뒤 바뀐 것이 없다) |
+| V6 | 테스트와 기대값이 기준점 그대로 | `git diff --stat <기준점 태그> -- tests/` | 출력 없음 (테스트를 처음 만든 뒤 바뀐 것이 없다). **수용된 예외(2026-12-09, 사용자 결정): `tests/expected/facts.json`의 K10 한 곳(`6 +-----`)** — notes/decisions.md |
 | V7 | 원본 환경 그대로 | `py -3.12 ..\setup\check_setup.py` 의 「원본 앱 … 패키지 38개 = lock-2022.txt」와 「git 태그 legacy-start」 줄 | `[통과]` |
 | V8 | 원본 DB 그대로(올리기 전까지) | `(Get-FileHash bakerydemodb).Hash` | 아래 「기준 해시」와 같다 — 실제 DB를 올린 뒤에는 `..\bakerydemodb.before`와 비교한다 |
 | V9 | 데이터 수 | 올린 DB로 페이지 · 이미지 수 | 페이지 31 · 이미지 37 (올리기 전과 같다) |
