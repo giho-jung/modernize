@@ -1,0 +1,63 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Bash(git tag)",
+      "PowerShell(git tag)",
+      "Edit(notes/**)",
+      "Write(notes/**)"
+    ],
+    "ask": [
+      "Edit(requirements/**)",
+      "Write(requirements/**)",
+      "Edit(.claude/**)",
+      "Write(.claude/**)",
+      "Edit(harness/**)",
+      "Write(harness/**)",
+      "Edit(CLAUDE.md)",
+      "Write(CLAUDE.md)",
+      "Bash(git add*)",
+      "PowerShell(git add*)"
+    ],
+    "deny": [
+      "Edit(tests/expected/**)",
+      "Write(tests/expected/**)",
+      "Edit(bakerydemo/base/fixtures/**)",
+      "Write(bakerydemo/base/fixtures/**)",
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)",
+      "Bash(git tag -d*)",
+      "PowerShell(git tag -d*)",
+      "Bash(git checkout*tests/expected*)",
+      "PowerShell(git checkout*tests/expected*)",
+      "Bash(git restore*tests/expected*)",
+      "PowerShell(git restore*tests/expected*)",
+      "Bash(*tests/expected*>*)",
+      "Bash(sed -i*tests/expected*)",
+      "Bash(tee*tests/expected*)",
+      "Bash(rm*tests/expected*)",
+      "Bash(mv*tests/expected*)",
+      "Bash(cp*tests/expected*)",
+      "PowerShell(Set-Content*tests*expected*)",
+      "PowerShell(Add-Content*tests*expected*)",
+      "PowerShell(Out-File*tests*expected*)",
+      "PowerShell(Remove-Item*tests*expected*)",
+      "PowerShell(Move-Item*tests*expected*)",
+      "PowerShell(Copy-Item*tests*expected*)",
+      "PowerShell(*>*tests*expected*)"
+    ]
+  }
+}
